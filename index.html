@@ -343,12 +343,12 @@
 <script>
 (function(){
   const ROOMS = [
-    {id:'nakheel', name:'غرفة النخيل', capacity:6},
-    {id:'saqr',    name:'غرفة الصقر',   capacity:10},
-    {id:'lulu',    name:'غرفة اللؤلؤة', capacity:20},
+    {id:'room1', name:'غرفة رقم 1', capacity:6},
+    {id:'room2', name:'غرفة رقم 2', capacity:10},
+    {id:'room3', name:'غرفة رقم 3', capacity:20},
   ];
   const WORK_HOURS = [8,9,10,11,12,13,14,15,16,17];
-  const ADMIN_PIN = '1234';
+  const ADMIN_PIN = 'abdo2005';
 
   let currentUser = null;
   let selectedDate = todayStr();
@@ -611,7 +611,7 @@
         <div class="modal" style="max-width:340px;text-align:center;">
           <h3>دخول لوحة التحكم</h3>
           <div class="sub">الرجاء إدخال الرمز السري</div>
-          <input type="password" id="pinInput" class="field-input" style="text-align:center;letter-spacing:6px;font-size:1.2rem;" maxlength="4" placeholder="••••">
+          <input type="text" id="pinInput" class="field-input" style="text-align:center;letter-spacing:3px;font-size:1.2rem;" maxlength="20" placeholder="الرمز السري">
           <div class="error-text" id="pinError" style="display:none;">رمز غير صحيح</div>
           <div class="modal-actions">
             <button class="btn-secondary" id="pinCancel">إلغاء</button>
